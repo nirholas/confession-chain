@@ -2,7 +2,7 @@
   "slug": "confession-chain",
   "name": "Confession Chain",
   "kind": "proof",
-  "description": "Package pseudonymous confessions with local redaction and permanence warnings.",
+  "description": "Static browser tool that places pasted text, unchanged, in the claim field of a SHA-256 hashed JSON envelope and measures it against Solana's 4,096-byte v1 limit. It does no redaction or encryption and publishes nothing, so remove identifying details first. Runs locally.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,
